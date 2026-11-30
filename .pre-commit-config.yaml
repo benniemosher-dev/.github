@@ -21,6 +21,6 @@ repos:
     hooks:
       - id: yamllint
   - repo: https://github.com/bridgecrewio/checkov
-    rev: 3.2.334
+    rev: 28d642c33cee90f21d7d9dea13f14860878ce27d  # frozen: 3.2.334
     hooks:
       - id: checkov_container
