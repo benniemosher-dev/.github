@@ -6,7 +6,7 @@ jobs:
   pre-commit:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/antonbabenko/pre-commit-terraform:latest@sha256:7ae0704c17d52e2f96c3c4c137c731738f7c558be01bcd35a0d810400fe691b4
+      image: ghcr.io/antonbabenko/pre-commit-terraform:latest@sha256:f9fe5763836126378f105a8432744609040dc6b259f497ff5c5bbf566cfa97a5
     defaults:
       run:
         shell: bash
