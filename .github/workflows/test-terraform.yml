@@ -6,7 +6,7 @@ on:
   workflow_call:
     inputs:
       terraform-versions:
-        description: JSON list of Terraform versions, e.g. '["1.16.5"]'.
+        description: JSON list of Terraform versions, e.g. '["1.17.2"]'.
         required: true
         type: string
       examples-path:
