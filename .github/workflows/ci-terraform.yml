@@ -30,7 +30,7 @@ on:
         required: false
         type: string
       terraform-versions:
-        default: '["1.17.2"]'
+        default: '["1.17.3"]'
         description: >-
           JSON list of Terraform versions for the test job. For a module, use
           the oldest version its required_version allows and the newest.
