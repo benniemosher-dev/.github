@@ -12,6 +12,6 @@ on:
 jobs:
   ci-terraform:
     name: Terraform CI
-    uses: "benniemosher-dev/.github/.github/workflows/ci-terraform.yml@2642b64e1d120d93b3fd3583cdad1ab2e3e5b002" # main
+    uses: "benniemosher-dev/.github/.github/workflows/ci-terraform.yml@be0724018c5bc926cc623dcabbeb8b73fc748676" # main
     # with:
     #   enable-cost: false
